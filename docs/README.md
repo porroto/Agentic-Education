@@ -2,6 +2,8 @@
 
 **State: draft.** Numbered research briefs that walk through the framework component by component, from the core idea to governance and ethics.
 
+[`index.html`](index.html) is a static, zero-tracker public landing page for GitHub Pages from `/docs` on `main`. It uses synthetic/public project language only and links to the Start Here documents in this repository.
+
 1. [`01-agentic-education.md`](01-agentic-education.md) — what Agentic Education means here
 2. [`02-human-agency-layer.md`](02-human-agency-layer.md) — preserving student agency alongside AI assistance
 3. [`03-proof-of-learning-framework.md`](03-proof-of-learning-framework.md) — the evidence and rubric model
