@@ -11,6 +11,37 @@
 
 *Not robot-first. Trust-first.*
 
+OpenLab / **S.A.T. — Skills, Agency & Trust** is a research and prototype framework for human-governed AI in K–12 learning. Learners do real missions, collect evidence, and reflect. AI can help review that evidence, but a teacher or another authorized human makes the final validation.
+
+## Start here
+
+1. [**Vision**](VISION.md): why OpenLab exists, and what it protects and rejects
+2. [**Anchor paper**](papers/from-co-intelligence-to-proof-of-learning.md): *From Co-Intelligence to Proof-of-Learning*
+3. [**PoLR v0.1**](framework/proof-of-learning-rubric.md): the Proof-of-Learning Rubric (review draft)
+4. [**MIRA**](agents/mira.md): *Meaningful Intelligence for Reflection and Agency*, the learner-facing companion spec
+5. [**Terminology**](docs/TERMINOLOGY.md): the project's canonical vocabulary
+6. [**Manifesto**](MANIFESTO.md) · [**Roadmap**](ROADMAP.md)
+
+A static public landing page for the same Start Here path lives at [`docs/index.html`](docs/index.html).
+
+## Safety boundaries
+
+- Synthetic and de-identified examples only. No real student data belongs in this repo.
+- **AI REVIEW ≠ HUMAN VALIDATION.** AI reviews, questions, and organizes. People validate.
+- No financialized learning tokens for children.
+- No hidden behavioral, biometric, emotional, or psychological profiling.
+- No AI system gets to declare a human's learning complete.
+- Classroom pilots need school policy compliance, consent, and ethics review first. See [governance/](governance/).
+
+## Collaborate or pilot
+
+- **Educators and researchers:** critique the paper, PoLR, or governance docs in [Discussions](https://github.com/porroto/Agentic-Education/discussions) or with an issue.
+- **Builders:** improve prototypes in [`agents/`](agents/) and [`prototypes/`](prototypes/), using synthetic data only.
+- **Pilot interest:** [`pilot-kit/`](pilot-kit/) is a draft and has not been run in a real classroom. Read it with the [teacher guide](pilot-kit/teacher-guide.md) before proposing a pilot.
+- Please read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+---
+
 ## What is this?
 
 **OpenLab Agentic Education** is a research and prototype framework exploring how learners, educators, families, communities, institutions, and AI agents can co-create and examine learning evidence **without surrendering human judgment or learner agency to automation**.
